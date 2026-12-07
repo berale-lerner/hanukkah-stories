@@ -307,7 +307,6 @@ svg{display:block}
     <button type="button" data-act="search" aria-label="חיפוש"><svg class="ic"><use href="#i-search"/></svg></button>
     <button type="button" data-open="1" aria-label="צפייה בסטוריז"><svg class="ic"><use href="#i-play"/></svg></button>
     <button type="button" data-act="random" aria-label="תירוץ אקראי"><svg class="ic"><use href="#i-dice"/></svg></button>
-    <a id="pdfLink2" target="_blank" rel="noopener" aria-label="הספר המלא"><svg class="ic"><use href="#i-book"/></svg></a>
   </div>
 </nav>
 
@@ -392,7 +391,7 @@ $('#stA').textContent = total;
 $('#stC').textContent = B.chapters.length;
 $('#bioSub').textContent = `${B.sub}.`;
 $('#footPub').textContent = B.publisher;
-$('#pdfLink').href = $('#pdfLink2').href = B.pdf;
+$('#pdfLink').href = B.pdf;
 
 function isDone(c) { return (progress[c.id] ?? -1) >= c.answers.length - 1; }
 function renderTray() {
