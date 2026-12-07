@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>ימי שמונה · קושיית הבית יוסף בסטוריז</title>
+<meta name="description" content="למה חנוכה שמונה ימים אם הנס היה רק שבעה? כ-500 תירוצים על קושיית הבית יוסף, בתמצית, לפי פרקי הספר ימי שמונה.">
+<meta property="og:title" content="ימי שמונה · קושיית הבית יוסף בסטוריז">
+<meta property="og:description" content="למה חנוכה שמונה ימים אם הנס היה רק שבעה? מאות תירוצים בתמצית, כמו סטוריז.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%23FEDA75'/%3E%3Cstop offset='.5' stop-color='%23D62976'/%3E%3Cstop offset='1' stop-color='%234F5BD5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23g)' d='M12 1.5c.7 3.6 5.6 6 5.6 11.5a5.6 5.6 0 0 1-11.2 0c0-2.8 1.5-4.4 2.8-5.7.1 2 1 3.2 2.3 3.7-.7-3.5.1-6.8.5-9.5z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#0095F6; --ink:#000; --muted:#737373; --line:#DBDBDB; --chip:#EFEFEF; --like:#FF3040;
+  --ring:linear-gradient(45deg,#FEDA75 0%,#FA7E1E 25%,#D62976 50%,#962FBF 75%,#4F5BD5 100%);
+  --ui:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Hebrew","Arial Hebrew",Arial,sans-serif;
+  --serif:"Frank Ruhl Libre","Times New Roman",serif;
+  --th-q:radial-gradient(120% 70% at 50% 108%,#F7A531 0%,#C2410C 28%,rgba(60,16,70,0) 62%),linear-gradient(180deg,#160B2E 0%,#2B1446 100%);
+  --th-a:linear-gradient(160deg,#2346A8 0%,#0E2463 55%,#2A1458 100%);
+  --th-b:linear-gradient(160deg,#C79A1E 0%,#8A6A10 50%,#4C3A07 100%);
+  --th-c:linear-gradient(160deg,#D2531A 0%,#951F0E 55%,#4E0F0A 100%);
+  --th-d:linear-gradient(160deg,#13887E 0%,#0A5751 55%,#05302D 100%);
+  --th-e:linear-gradient(160deg,#E0407F 0%,#9A31C2 55%,#4F5BD5 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--ui);color:var(--ink);background:#fff;font-size:14px;line-height:1.4}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+.ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.app{max-width:470px;margin:0 auto;padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+
+/* top bar */
+.topbar{position:sticky;top:0;z-index:20;background:#fff;height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-bottom:1px solid transparent;transition:border-color .2s}
+.topbar.scrolled{border-bottom-color:var(--line)}
+.logo{font-family:var(--serif);font-weight:900;font-size:27px;letter-spacing:-.5px;line-height:1;display:flex;align-items:baseline;gap:7px}
+.logo small{font-family:var(--ui);font-weight:400;font-size:12px;color:var(--muted);letter-spacing:0}
+.top-actions{display:flex;gap:18px}
+
+/* story tray */
+.tray{display:flex;gap:14px;overflow-x:auto;padding:10px 14px 12px;scrollbar-width:none;border-bottom:1px solid var(--line)}
+.tray::-webkit-scrollbar{display:none}
+.tray-item{flex:0 0 auto;width:70px;display:flex;flex-direction:column;align-items:center;gap:5px}
+.ring{display:block;width:70px;height:70px;border-radius:50%;padding:2.5px;background:var(--ring)}
+.ring.seen{background:var(--line)}
+.ring-in{width:100%;height:100%;border-radius:50%;background:#fff;padding:3px}
+.av{width:100%;height:100%;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;overflow:hidden}
+.av svg{width:52%;height:52%;fill:#fff}
+.tray-item span{font-size:12px;max-width:74px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#262626}
+.tray-item:active .ring{transform:scale(.94)}
+
+/* post */
+.post{border-bottom:1px solid var(--line);padding-bottom:14px}
+.post-head{display:flex;align-items:center;gap:10px;padding:10px 14px}
+.post-head .ring{width:36px;height:36px;padding:1.8px}
+.post-head .ring-in{padding:1.8px}
+.who b{display:block;font-size:14px;font-weight:600}
+.who span{font-size:12px;color:#262626}
+.carousel{position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;aspect-ratio:4/5;scroll-snap-align:center;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:34px 30px;position:relative;overflow:hidden}
+.slide .src{position:absolute;bottom:22px;right:30px;font-size:13px;opacity:.8}
+.slide.s1{background:var(--th-q)}
+.slide.s1 q{font-family:var(--serif);font-size:30px;line-height:1.45;font-weight:500;quotes:none}
+.slide.s1 q em{font-style:normal;font-weight:900;color:#FFD27A}
+.slide.s2{background:#fff;color:#000;border-block:1px solid var(--line)}
+.slide.s2 h2{font-family:var(--serif);font-weight:900;font-size:44px;line-height:1.05;letter-spacing:-.5px;margin-bottom:18px}
+.slide.s2 p{font-family:var(--serif);font-size:20px;line-height:1.6;color:#262626;max-width:30ch}
+.slide.s2 .src{color:#262626}
+.seven{display:flex;gap:6px;margin-top:26px;direction:rtl}
+.seven i{flex:1;height:44px;border-radius:7px;background:#F7A531;position:relative}
+.seven i:first-child{background:repeating-linear-gradient(45deg,#fff 0 5px,#F7A531 5px 7px);outline:1.5px dashed #F7A531;outline-offset:-1.5px}
+.seven-cap{font-size:12px;color:var(--muted);margin-top:8px;display:flex;justify-content:space-between}
+.slide.s3{background:var(--ring)}
+.slide.s3 .big{font-family:var(--serif);font-weight:900;font-size:110px;line-height:.9;letter-spacing:-3px}
+.slide.s3 p{font-family:var(--serif);font-size:21px;line-height:1.5;margin-top:14px;max-width:24ch}
+.slide.s3 button{margin-top:26px;align-self:flex-start;background:#fff;color:#000;font-weight:600;padding:10px 18px;border-radius:10px}
+.cnt{position:absolute;top:14px;left:14px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;padding:3px 9px;border-radius:12px;z-index:2}
+.post-bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:6px 10px 2px}
+.acts{display:flex;gap:4px}
+.acts button,.post-bar>.save{padding:6px}
+.post-bar>.save{justify-self:end}
+.dots{display:flex;gap:4px}
+.dots i{width:6px;height:6px;border-radius:50%;background:#A8A8A8;transition:background .2s}
+.dots i.on{background:var(--blue)}
+.liked .heart{fill:var(--like);stroke:var(--like)}
+.pop{animation:pop .35s ease}
+@keyframes pop{40%{transform:scale(1.25)}}
+.caption{padding:4px 14px 0;font-size:14px;line-height:1.45}
+.caption b{font-weight:600}
+.tag{color:#00376B}
+.cta{display:block;margin:12px 14px 0;width:calc(100% - 28px);background:var(--blue);color:#fff;font-weight:600;border-radius:9px;padding:10px;font-size:14px}
+.cta:active{opacity:.75}
+
+/* book profile */
+.profile{padding:18px 14px 6px}
+.p-top{display:flex;align-items:center;gap:22px}
+.p-top .ring{width:84px;height:84px;flex:0 0 auto}
+.stats{display:flex;flex:1;justify-content:space-around;text-align:center}
+.stats b{display:block;font-size:17px;font-weight:600}
+.stats span{font-size:13px}
+.bio{margin-top:10px;font-size:14px}
+.bio b{font-weight:600;display:block}
+.bio a{color:#00376B;font-weight:600}
+.searchbox{margin-top:14px;display:flex;align-items:center;gap:8px;background:var(--chip);border-radius:9px;padding:0 12px;height:38px;color:var(--muted)}
+.searchbox .ic{width:17px;height:17px}
+.searchbox input{flex:1;border:0;background:none;font:inherit;font-size:15px;color:#000;outline:none;min-width:0}
+.searchbox input::placeholder{color:var(--muted)}
+.tabs{display:flex;border-top:1px solid var(--line);margin-top:16px;position:sticky;top:56px;background:#fff;z-index:10}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 7px;color:var(--muted);font-size:11px;border-top:1px solid transparent;margin-top:-1px}
+.tab svg{width:20px;height:20px}
+.tab[aria-selected=true]{color:#000;border-top-color:#000}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.tile{aspect-ratio:3/4;color:#fff;padding:10px 9px;display:flex;flex-direction:column;justify-content:space-between;text-align:right;position:relative;overflow:hidden}
+.tile .tn{font-family:var(--serif);font-weight:900;font-size:24px;line-height:1;opacity:.95}
+.tile .tt{font-family:var(--serif);font-weight:500;font-size:14px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;text-wrap:pretty}
+.tile .hv{position:absolute;top:8px;left:8px;width:16px;height:16px;fill:#fff;stroke:none}
+.tile:active{filter:brightness(.85)}
+.empty{grid-column:1/-1;padding:46px 20px;text-align:center;color:var(--muted);font-size:14px}
+.empty b{display:block;color:#000;font-size:16px;margin-bottom:4px}
+.more{display:block;margin:14px auto 0;color:var(--blue);font-weight:600;padding:8px 16px}
+.foot{padding:26px 18px 12px;color:var(--muted);font-size:12px;text-align:center;line-height:1.6}
+.foot a{color:#00376B}
+
+/* bottom nav */
+.bottombar{position:fixed;bottom:0;inset-inline:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.bottombar div{max-width:470px;margin:0 auto;display:flex;justify-content:space-around;height:50px;align-items:center}
+.bottombar button,.bottombar a{padding:10px 14px}
+.bottombar .ic{width:26px;height:26px}
+
+/* viewer */
+.viewer{position:fixed;inset:0;z-index:100;background:#1a1a1a;display:flex;align-items:center;justify-content:center;gap:18px}
+.viewer[hidden]{display:none}
+.stage{position:relative;width:100vw;height:100vh;height:100dvh;perspective:1100px}
+.face{position:absolute;inset:0;backface-visibility:hidden;transform-style:preserve-3d}
+.story{position:absolute;inset:0;background:var(--th);color:#fff;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;display:flex;flex-direction:column}
+@media (min-width:600px){.stage{height:min(92vh,880px);width:calc(min(92vh,880px) * 9 / 16)}.story{border-radius:10px}}
+.bars{display:flex;gap:3px;padding:10px 9px 0;padding-top:calc(10px + env(safe-area-inset-top))}
+.bar{flex:1;height:2.5px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden}
+.bar i{display:block;height:100%;background:#fff;transform:scaleX(0);transform-origin:right}
+.bar.done i{transform:scaleX(1)}
+.s-head{display:flex;align-items:center;gap:9px;padding:10px 12px 0}
+.s-head .av{width:32px;height:32px;flex:0 0 auto;box-shadow:0 0 0 1.5px rgba(255,255,255,.5)}
+.s-name{flex:1;min-width:0;display:flex;align-items:baseline;gap:8px;font-size:14px;white-space:nowrap}
+.s-name b{font-weight:600;overflow:hidden;text-overflow:ellipsis}
+.s-name span{opacity:.7;font-size:13px}
+.s-head button{padding:6px;color:#fff}
+.s-head .ic{width:24px;height:24px}
+.s-body{flex:1;display:flex;flex-direction:column;justify-content:center;padding:18px 26px 10px;position:relative;min-height:0}
+.wm{position:absolute;top:2%;left:-4%;font-family:var(--serif);font-weight:900;font-size:min(46vw,250px);line-height:.85;opacity:.1;pointer-events:none;white-space:nowrap}
+.s-no{align-self:flex-start;font-size:13px;background:rgba(255,255,255,.16);padding:4px 11px;border-radius:20px;margin-bottom:16px;backdrop-filter:blur(6px)}
+.s-title{font-family:var(--serif);font-weight:700;font-size:clamp(25px,7.4vw,33px);line-height:1.22;text-wrap:balance;margin-bottom:14px;position:relative}
+.s-text{font-family:var(--serif);font-weight:400;font-size:clamp(17px,4.9vw,20px);line-height:1.68;opacity:.94;position:relative;text-wrap:pretty}
+.sticker{align-self:center;margin:4px 0 14px;max-width:84%;background:#fff;color:#000;border-radius:12px;padding:9px 14px 9px 16px;display:flex;align-items:center;gap:10px;box-shadow:0 6px 22px rgba(0,0,0,.25);transform:rotate(-1.5deg)}
+.sticker svg{width:22px;height:22px;flex:0 0 auto;stroke:#000}
+.sticker small{display:block;font-size:11px;color:var(--muted);line-height:1.2}
+.sticker b{display:block;font-family:var(--serif);font-weight:700;font-size:17px;line-height:1.25}
+.s-foot{display:flex;align-items:center;gap:10px;padding:6px 12px calc(12px + env(safe-area-inset-bottom))}
+.pill{flex:1;min-width:0;border:1px solid rgba(255,255,255,.6);border-radius:22px;height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;font-size:14px;color:#fff}
+.pill svg{width:16px;height:16px}
+.s-foot>button{padding:8px;color:#fff}
+.s-foot .ic{width:27px;height:27px}
+.story.liked .heart{fill:var(--like);stroke:var(--like)}
+.holding .s-head,.holding .s-foot,.holding .bars{opacity:0;transition:opacity .2s}
+.nav-arrow{display:none;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.85);color:#000;place-items:center;flex:0 0 auto}
+.nav-arrow .ic{width:18px;height:18px;stroke-width:2.5}
+.v-close{display:none;position:absolute;top:18px;left:22px;color:#fff;padding:6px}
+.v-close .ic{width:30px;height:30px}
+@media (min-width:600px){.nav-arrow{display:grid}.v-close{display:block}.s-head .x{display:none}}
+.hint{position:absolute;inset:0;z-index:5;display:grid;grid-template-columns:3fr 7fr;background:rgba(0,0,0,.55);color:#fff;text-align:center;font-size:15px}
+.hint div{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px}
+.hint div+div{border-inline-start:1px dashed rgba(255,255,255,.5)}
+.hint .ic{width:34px;height:34px}
+.hint p{position:absolute;top:15%;inset-inline:0;padding:0 24px;font-size:14px;line-height:1.6;opacity:.95}
+.hint[hidden]{display:none}
+
+/* cube */
+.face.out-next{animation:outNext .42s ease-in forwards}
+.face.in-next{animation:inNext .42s ease-out forwards}
+.face.out-prev{animation:outPrev .42s ease-in forwards}
+.face.in-prev{animation:inPrev .42s ease-out forwards}
+@keyframes outNext{to{transform:rotateY(90deg)}}
+@keyframes inNext{from{transform:rotateY(-90deg)}to{transform:none}}
+@keyframes outPrev{to{transform:rotateY(-90deg)}}
+@keyframes inPrev{from{transform:rotateY(90deg)}to{transform:none}}
+.drag .story{transition:none}
+.story.back{transition:transform .2s ease}
+
+.toast{position:fixed;bottom:calc(76px + env(safe-area-inset-bottom));left:50%;transform:translate(-50%,20px);background:#262626;color:#fff;padding:10px 16px;border-radius:8px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:200}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (prefers-reduced-motion:reduce){
+  .face.out-next,.face.out-prev{animation:fadeOut .2s forwards}
+  .face.in-next,.face.in-prev{animation:fadeIn .2s forwards}
+  @keyframes fadeOut{to{opacity:0}} @keyframes fadeIn{from{opacity:0}}
+  .pop{animation:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.4s-7.6-4.6-9.4-9.4C1.3 7.6 3.5 4.3 7 4.3c2.1 0 3.6 1.2 5 3.1 1.4-1.9 2.9-3.1 5-3.1 3.5 0 5.7 3.3 4.4 6.7-1.8 4.8-9.4 9.4-9.4 9.4z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M12 3.2a8.6 8.6 0 0 0-7.5 12.8L3.3 20.7l4.8-1.2A8.6 8.6 0 1 0 12 3.2z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M21.6 2.6 2.7 9.3l7.6 3.5 3.4 7.7zM10.3 12.8l11.3-10.2"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M19 21.2l-7-5.2-7 5.2V3.8A.9.9 0 0 1 5.9 3h12.2a.9.9 0 0 1 .9.8z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.4"/><path d="m16.2 16.2 5.3 5.3"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.3 12 3l9 7.3V21h-6.3v-6.4H9.3V21H3z"/></symbol>
+  <symbol id="i-dice" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4.5"/><circle cx="8.3" cy="8.3" r=".9" fill="currentColor"/><circle cx="15.7" cy="15.7" r=".9" fill="currentColor"/><circle cx="12" cy="12" r=".9" fill="currentColor"/><circle cx="15.7" cy="8.3" r=".9" fill="currentColor"/><circle cx="8.3" cy="15.7" r=".9" fill="currentColor"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.2A2.2 2.2 0 0 1 6.2 3H20v14.6H6.2A2.2 2.2 0 0 0 4 19.8zM4 19.8A2.2 2.2 0 0 0 6.2 22H20v-4.4"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 4.5v15M16 4.5v15"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></symbol>
+  <symbol id="i-hold" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M10 8.8v6.4M14 8.8v6.4"/></symbol>
+  <!-- chapter glyphs (filled) -->
+  <symbol id="g-flame" viewBox="0 0 24 24"><path d="M12 1.8c.7 3.5 5.4 5.9 5.4 11.3a5.4 5.4 0 0 1-10.8 0c0-2.7 1.4-4.3 2.7-5.5.1 1.9 1 3.1 2.3 3.6-.7-3.4.1-6.7.4-9.4z"/></symbol>
+  <symbol id="g-jar" viewBox="0 0 24 24"><path d="M8.6 2.5h6.8v1.6h-1v2.3c2.9 1.2 4.6 3.6 4.6 7.1 0 4.5-3 8-7 8s-7-3.5-7-8c0-3.5 1.7-5.9 4.6-7.1V4.1h-1z"/><circle cx="12" cy="13.6" r="2.3" fill="#000" fill-opacity=".28"/></symbol>
+  <symbol id="g-drop" viewBox="0 0 24 24"><path d="M12 2.4s6.6 7 6.6 12a6.6 6.6 0 0 1-13.2 0c0-5 6.6-12 6.6-12z"/></symbol>
+  <symbol id="g-jarlow" viewBox="0 0 24 24"><path d="M8.6 2.5h6.8v1.6h-1v2.3c2.9 1.2 4.6 3.6 4.6 7.1 0 4.5-3 8-7 8s-7-3.5-7-8c0-3.5 1.7-5.9 4.6-7.1V4.1h-1z" fill-opacity=".38"/><path d="M5.1 15.6h13.8c-.8 3.3-3.5 5.9-6.9 5.9s-6.1-2.6-6.9-5.9z"/></symbol>
+  <symbol id="g-eight" viewBox="0 0 24 24"><circle cx="12" cy="7.4" r="4.3" fill="none" stroke="currentColor" stroke-width="2.6"/><circle cx="12" cy="16.4" r="5" fill="none" stroke="currentColor" stroke-width="2.6"/></symbol>
+  <symbol id="g-dots" viewBox="0 0 24 24"><path d="M12 2.5l1.9 6.1 6.1 1.9-6.1 1.9-1.9 6.1-1.9-6.1L4 10.5l6.1-1.9z"/><circle cx="18.6" cy="18.6" r="2.2"/><circle cx="5.4" cy="18.9" r="1.5"/></symbol>
+  <symbol id="g-book" viewBox="0 0 24 24"><path d="M5 3.5h11.5A2.5 2.5 0 0 1 19 6v14.5H7.5A2.5 2.5 0 0 1 5 18z"/><path d="M12 7.2c.4 1.8 2.6 2.9 2.6 5.4a2.6 2.6 0 0 1-5.2 0c0-1.3.7-2.1 1.3-2.7.1 1 .5 1.5 1.1 1.8-.3-1.7.1-3.2.2-4.5z" fill="#000" fill-opacity=".3"/></symbol>
+</svg>
+
+<div class="app" id="app">
+  <header class="topbar" id="topbar">
+    <h1 class="logo">ימי שמונה <small>קושיית הב״י</small></h1>
+    <div class="top-actions">
+      <button type="button" data-act="random" aria-label="תירוץ אקראי"><svg class="ic"><use href="#i-dice"/></svg></button>
+      <button type="button" data-act="search" aria-label="חיפוש תירוץ"><svg class="ic"><use href="#i-search"/></svg></button>
+    </div>
+  </header>
+
+  <nav class="tray" id="tray" aria-label="סטוריז לפי פרקי הספר"></nav>
+
+  <article class="post" id="post">
+    <header class="post-head">
+      <div class="ring"><div class="ring-in"><div class="av" style="background:var(--th-q)"><svg><use href="#g-flame"/></svg></div></div></div>
+      <div class="who"><b>yemei.shmona</b><span>בית יוסף, אורח חיים סימן תר״ע</span></div>
+    </header>
+    <div class="carousel">
+      <span class="cnt" id="cnt">1/3</span>
+      <div class="slides" id="slides">
+        <section class="slide s1" aria-label="הגמרא">
+          <q>בדקו ולא מצאו אלא פך אחד של שמן… ולא היה בו אלא להדליק <em>יום אחד</em>. נעשה בו נס והדליקו ממנו <em>שמונה ימים</em>.</q>
+          <span class="src">שבת כא ע״ב</span>
+        </section>
+        <section class="slide s2" aria-label="הקושיה">
+          <h2>אז הנס היה רק שבעה ימים?</h2>
+          <p>השמן שבפך הספיק ללילה הראשון בלי שום נס. למה, אם כן, תיקנו שמונה ימי חנוכה ולא שבעה?</p>
+          <div class="seven" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seven-cap" aria-hidden="true"><span>לילה א׳: שמן רגיל</span><span>ב׳–ח׳: נס</span></div>
+          <span class="src">בית יוסף, או״ח סימן תר״ע</span>
+        </section>
+        <section class="slide s3" aria-label="התירוצים">
+          <div class="big" id="bigCount">500</div>
+          <p>תירוצים, מסודרים בחמשת פרקי הספר ״ימי שמונה״.</p>
+          <button type="button" data-open="0">לצפייה בסטוריז</button>
+        </section>
+      </div>
+    </div>
+    <div class="post-bar">
+      <div class="acts">
+        <button type="button" id="postLike" aria-label="אהבתי" aria-pressed="false"><svg class="ic heart"><use href="#i-heart"/></svg></button>
+        <button type="button" data-open="0" aria-label="פתיחת התירוצים"><svg class="ic"><use href="#i-chat"/></svg></button>
+        <button type="button" data-act="share-site" aria-label="שיתוף"><svg class="ic"><use href="#i-send"/></svg></button>
+      </div>
+      <div class="dots" id="dots"><i class="on"></i><i></i><i></i></div>
+      <a class="save" href="#book" aria-label="לרשימת התירוצים"><svg class="ic"><use href="#i-save"/></svg></a>
+    </div>
+    <p class="caption"><b>yemei.shmona</b> הקושיה שכל דור מוסיף לה תירוץ. האדמו״ר מקלויזנבורג נהג לחדש תירוץ בכל לילה של חנוכה. כאן <span id="capCount">כ-500</span> מהם בתמצית, לפי פרקי הספר, ולכל תירוץ המקור שלו. <span class="tag">#קושיית_הבית_יוסף</span> <span class="tag">#חנוכה</span></p>
+    <button type="button" class="cta" data-open="1">לתירוצים, מהפרק הראשון</button>
+  </article>
+
+  <section class="profile" id="book">
+    <div class="p-top">
+      <div class="ring"><div class="ring-in"><div class="av" style="background:var(--th-b)"><svg><use href="#g-book"/></svg></div></div></div>
+      <div class="stats">
+        <div><b id="stA">0</b><span>תירוצים</span></div>
+        <div><b id="stC">5</b><span>פרקים</span></div>
+        <div><b>1</b><span>קושיה</span></div>
+      </div>
+    </div>
+    <p class="bio"><b>ימי שמונה</b><span id="bioSub"></span><br><a id="pdfLink" target="_blank" rel="noopener">הספר המלא (PDF)</a></p>
+    <label class="searchbox"><svg class="ic"><use href="#i-search"/></svg><span class="sr">חיפוש</span><input id="q" type="search" placeholder="חיפוש לפי נושא או ספר, למשל: פתילה, חתם סופר" autocomplete="off"></label>
+  </section>
+  <div class="tabs" id="tabs" role="tablist" aria-label="סינון לפי פרק"></div>
+  <div class="grid" id="grid"></div>
+  <button type="button" class="more" id="more" hidden>עוד תירוצים</button>
+  <p class="foot">התקצירים נכתבו לאתר הזה לפי הספר ״ימי שמונה״ (<span id="footPub"></span>). לנוסח המלא ולמקורות המדויקים, ראו בספר.</p>
+</div>
+
+<nav class="bottombar" aria-label="ניווט">
+  <div>
+    <button type="button" data-act="home" aria-label="ראשי"><svg class="ic"><use href="#i-home"/></svg></button>
+    <button type="button" data-act="search" aria-label="חיפוש"><svg class="ic"><use href="#i-search"/></svg></button>
+    <button type="button" data-open="1" aria-label="צפייה בסטוריז"><svg class="ic"><use href="#i-play"/></svg></button>
+    <button type="button" data-act="random" aria-label="תירוץ אקראי"><svg class="ic"><use href="#i-dice"/></svg></button>
+    <a id="pdfLink2" target="_blank" rel="noopener" aria-label="הספר המלא"><svg class="ic"><use href="#i-book"/></svg></a>
+  </div>
+</nav>
+
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="צפייה בתירוצים" hidden tabindex="-1">
+  <button type="button" class="v-close" data-v="close" aria-label="סגירה"><svg class="ic"><use href="#i-x"/></svg></button>
+  <button type="button" class="nav-arrow" data-v="prev" aria-label="הקודם"><svg class="ic"><use href="#i-right"/></svg></button>
+  <div class="stage" id="stage">
+    <div class="face" id="face">
+      <div class="story" id="story">
+        <div class="bars" id="bars"></div>
+        <header class="s-head">
+          <div class="av" id="sAv"><svg><use href="#g-flame"/></svg></div>
+          <div class="s-name"><b id="sName"></b><span id="sCount"></span></div>
+          <button type="button" data-v="pause" aria-label="השהיה"><svg class="ic"><use id="pauseUse" href="#i-pause"/></svg></button>
+          <button type="button" class="x" data-v="close" aria-label="סגירה"><svg class="ic"><use href="#i-x"/></svg></button>
+        </header>
+        <div class="s-body">
+          <div class="wm" id="sWm" aria-hidden="true"></div>
+          <span class="s-no" id="sNo"></span>
+          <h2 class="s-title" id="sTitle"></h2>
+          <p class="s-text" id="sText"></p>
+        </div>
+        <div class="sticker" id="sticker">
+          <svg class="ic"><use href="#i-book"/></svg>
+          <div><small id="stkLabel">מקור</small><b id="sSrc"></b></div>
+        </div>
+        <footer class="s-foot">
+          <a class="pill" id="sPage" target="_blank" rel="noopener"><span id="sPageTxt"></span><svg class="ic"><use href="#i-ext"/></svg></a>
+          <button type="button" data-v="like" aria-label="אהבתי" aria-pressed="false"><svg class="ic heart"><use href="#i-heart"/></svg></button>
+          <button type="button" data-v="share" aria-label="שיתוף התירוץ"><svg class="ic"><use href="#i-send"/></svg></button>
+        </footer>
+        <div class="hint" id="hint" hidden>
+          <div><svg class="ic"><use href="#i-right"/></svg>הקודם</div>
+          <div><svg class="ic"><use href="#i-left"/></svg>הבא</div>
+          <p>החזיקו כדי לעצור · החליקו לפרק הבא · גררו למטה לסגירה</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <button type="button" class="nav-arrow" data-v="next" aria-label="הבא"><svg class="ic"><use href="#i-left"/></svg></button>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="data.js"></script>
+<script>
+(() => {
+const B = window.BOOK;
+const $ = (s, r = document) => r.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------- storage (best effort) ---------- */
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+};
+const progress = store.get('ys-progress', {});
+const likes = new Set(store.get('ys-likes', []));
+
+/* ---------- data ---------- */
+const intro = {
+  id: 'q', num: '', name: 'הקושיה', short: 'הקושיה', icon: 'flame', intro: true,
+  answers: [
+    { t: 'נעשה בו נס והדליקו ממנו שמונה ימים', s: 'בדקו במקדש ולא מצאו אלא פך אחד של שמן בחותמו של כהן גדול, ולא היה בו אלא כדי להדליק יום אחד.', src: 'גמרא, שבת כא ע״ב', lab: 'מקור' },
+    { t: 'אז הנס היה רק שבעה ימים?', s: 'בפך היה שמן ללילה אחד, כך שבלילה הראשון השמן דלק כדרכו. למה, אם כן, קבעו שמונה ימי חנוכה ולא שבעה?', src: 'בית יוסף, או״ח סימן תר״ע', lab: 'הקושיה' },
+    { t: 'מאות תירוצים', s: `מהראשונים ועד ימינו נאמרו על הקושיה הזו מאות תירוצים. הספר ״ימי שמונה״ אסף ${'COUNT'} מהם וסידר אותם בחמישה פרקים. הבא בתור: פרק א׳.`, src: `ימי שמונה, ${B.publisher}`, lab: 'הספר' }
+  ]
+};
+const CH = [intro, ...B.chapters];
+const total = B.chapters.reduce((a, c) => a + c.answers.length, 0);
+intro.answers[2].s = intro.answers[2].s.replace('COUNT', total.toLocaleString('he-IL'));
+const theme = c => `var(--th-${c.id})`;
+const glyph = { flame:'g-flame', jar:'g-jar', drop:'g-drop', jarlow:'g-jarlow', eight:'g-eight', dots:'g-dots' };
+const avatar = c => `<div class="av" style="background:${theme(c)}"><svg><use href="#${glyph[c.icon] || 'g-flame'}"/></svg></div>`;
+const aid = (c, i) => `${c.id}${i + 1}`;
+const pdfPage = p => B.pdf + (p ? `#page=${p + (B.pageOffset || 0)}` : '');
+
+/* ---------- home ---------- */
+$('#bigCount').textContent = total;
+$('#capCount').textContent = total;
+$('#stA').textContent = total;
+$('#stC').textContent = B.chapters.length;
+$('#bioSub').textContent = `${B.sub}. ${B.publisher}.`;
+$('#footPub').textContent = B.publisher;
+$('#pdfLink').href = $('#pdfLink2').href = B.pdf;
+
+function isDone(c) { return (progress[c.id] ?? -1) >= c.answers.length - 1; }
+function renderTray() {
+  $('#tray').innerHTML = CH.map((c, i) => `
+    <button type="button" class="tray-item" data-open="${i}" aria-label="${esc(c.name)}${c.intro ? '' : `, ${c.answers.length} תירוצים`}">
+      <div class="ring ${isDone(c) ? 'seen' : ''}"><div class="ring-in">${avatar(c)}</div></div>
+      <span>${esc(c.short)}</span>
+    </button>`).join('');
+}
+renderTray();
+
+// carousel
+const slides = $('#slides');
+slides.addEventListener('scroll', () => {
+  const i = Math.round(Math.abs(slides.scrollLeft) / slides.clientWidth);
+  $('#cnt').textContent = `${i + 1}/3`;
+  [...$('#dots').children].forEach((d, j) => d.classList.toggle('on', j === i));
+}, { passive: true });
+const postLike = $('#postLike');
+if (store.get('ys-postlike', false)) postLike.parentElement.parentElement.classList.add('liked');
+postLike.addEventListener('click', () => {
+  const box = postLike.parentElement.parentElement;
+  const on = box.classList.toggle('liked');
+  postLike.setAttribute('aria-pressed', on);
+  postLike.firstElementChild.classList.remove('pop'); void postLike.offsetWidth; postLike.firstElementChild.classList.add('pop');
+  store.set('ys-postlike', on);
+});
+window.addEventListener('scroll', () => $('#topbar').classList.toggle('scrolled', scrollY > 4), { passive: true });
+
+// tabs + grid
+let tab = 'all', query = '', limit = 60;
+const tabs = [{ id: 'all', short: 'הכל', ic: 'i-grid' }, ...B.chapters.map(c => ({ id: c.id, short: c.short, g: glyph[c.icon] })), { id: 'liked', short: 'אהבתי', ic: 'i-heart' }];
+$('#tabs').innerHTML = tabs.map(t => `<button type="button" class="tab" role="tab" data-tab="${t.id}" aria-selected="${t.id === tab}">
+  <svg ${t.ic ? 'class="ic"' : 'fill="currentColor"'}><use href="#${t.ic || t.g}"/></svg>${esc(t.short)}</button>`).join('');
+const norm = s => String(s || '').replace(/[֑-ׇ"״׳'.,:;()\-]/g, '').toLowerCase();
+const flat = B.chapters.flatMap((c, ci) => c.answers.map((a, i) => ({ c, ci: ci + 1, i, a, key: norm(`${a.t} ${a.s} ${a.src} ${a.n}`) })));
+function renderGrid() {
+  const q = norm(query.trim());
+  let list = flat.filter(x => (tab === 'all' || x.c.id === tab || (tab === 'liked' && likes.has(aid(x.c, x.i)))) && (!q || q.split(/\s+/).every(w => x.key.includes(w))));
+  const n = list.length;
+  list = list.slice(0, limit);
+  $('#grid').innerHTML = n ? list.map(x => `
+    <button type="button" class="tile" style="background:${theme(x.c)}" data-open="${x.ci}" data-i="${x.i}" aria-label="${esc(x.a.t)}">
+      ${likes.has(aid(x.c, x.i)) ? '<svg class="hv"><use href="#i-heart"/></svg>' : ''}
+      <span class="tn">${esc(x.a.n || x.i + 1)}</span><span class="tt">${esc(x.a.t)}</span>
+    </button>`).join('')
+    : `<div class="empty">${tab === 'liked' && !q ? '<b>עדיין אין תירוצים שאהבתם</b>לחצו על הלב בתוך סטורי כדי לשמור אותו כאן.' : `<b>לא נמצא תירוץ</b>נסו מילה אחרת, או חפשו לפי שם הספר.`}</div>`;
+  $('#more').hidden = n <= limit;
+}
+renderGrid();
+$('#tabs').addEventListener('click', e => {
+  const b = e.target.closest('[data-tab]'); if (!b) return;
+  tab = b.dataset.tab; limit = 60;
+  $('#tabs').querySelectorAll('.tab').forEach(t => t.setAttribute('aria-selected', t === b));
+  renderGrid();
+});
+let qT; $('#q').addEventListener('input', e => { clearTimeout(qT); qT = setTimeout(() => { query = e.target.value; limit = 60; renderGrid(); }, 120); });
+$('#more').addEventListener('click', () => { limit += 90; renderGrid(); });
+
+/* ---------- toast / share ---------- */
+let tT;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(tT); tT = setTimeout(() => t.classList.remove('show'), 1800); }
+async function share(title, text, url) {
+  if (navigator.share) { try { await navigator.share({ title, text, url }); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  try { await navigator.clipboard.writeText(`${text}\n${url}`); toast('הקישור הועתק'); } catch { toast(url); }
+}
+
+/* ---------- viewer ---------- */
+function hist(m, st, url) { try { history[m](st, '', url); return true; } catch { return false; } }
+const V = $('#viewer'), stage = $('#stage'), face = $('#face'), story = $('#story');
+let ci = 0, si = 0, open = false, pushed = false, opener = null;
+let dur = 8000, elapsed = 0, t0 = 0, raf = 0, paused = false, userPaused = false, curFill = null, busy = false;
+const SEG = 10;
+
+function durationFor(a) { return Math.max(7000, Math.min(16000, 4200 + ((a.t || '').length + (a.s || '').length) * 52)); }
+
+function fill(c, i) {
+  const a = c.answers[i];
+  story.style.setProperty('--th', theme(c));
+  $('#sAv').outerHTML = avatar(c).replace('class="av"', 'class="av" id="sAv"');
+  $('#sName').textContent = c.intro ? 'הקושיה' : c.short;
+  $('#sCount').textContent = c.intro ? '' : `פרק ${c.num}׳ · ${i + 1}/${c.answers.length}`;
+  $('#sWm').textContent = c.intro ? ['א', '?', String(total)][i] : (a.n || '');
+  $('#sNo').textContent = c.intro ? ['הגמרא', 'הקושיה', 'ימי שמונה'][i] : `תירוץ ${a.n || i + 1}`;
+  $('#sTitle').textContent = a.t;
+  $('#sText').textContent = a.s;
+  $('#stkLabel').textContent = a.lab || 'מקור';
+  $('#sSrc').textContent = a.src && a.src !== '—' ? a.src : 'ללא ציון מקור';
+  const pg = $('#sPage');
+  if (c.intro) { pg.href = B.pdf; $('#sPageTxt').textContent = 'הספר ימי שמונה'; }
+  else { pg.href = pdfPage(a.p); $('#sPageTxt').textContent = a.p ? `ימי שמונה, עמ׳ ${a.p}` : 'ימי שמונה'; }
+  const id = aid(c, i), liked = !c.intro && likes.has(id);
+  story.classList.toggle('liked', liked);
+  const lb = story.querySelector('[data-v=like]'); lb.hidden = !!c.intro; lb.setAttribute('aria-pressed', liked);
+  // bars
+  const n = c.answers.length, base = Math.floor(i / SEG) * SEG, cnt = Math.min(SEG, n - base);
+  let h = '';
+  for (let k = 0; k < cnt; k++) h += `<div class="bar ${base + k < i ? 'done' : ''}"><i></i></div>`;
+  $('#bars').innerHTML = h;
+  curFill = $('#bars').children[i - base].firstElementChild;
+}
+
+function show(nci, nsi, dir) {
+  const c = CH[nci];
+  ci = nci; si = nsi;
+  const go = () => {
+    fill(c, si);
+    if (!c.intro) { progress[c.id] = Math.max(progress[c.id] ?? -1, si); store.set('ys-progress', progress); }
+    const hash = c.intro ? '#s/q' : `#s/${c.id}/${si + 1}`;
+    if (open) hist('replaceState', { v: 1 }, hash);
+    elapsed = 0; dur = durationFor(c.answers[si]);
+    restart();
+  };
+  if (dir && open) cube(dir, go); else go();
+}
+
+function cube(dir, go) {
+  const old = face.cloneNode(true);
+  old.removeAttribute('id'); old.querySelectorAll('[id]').forEach(n => n.removeAttribute('id'));
+  stage.appendChild(old);
+  const w = stage.clientWidth;
+  [old, face].forEach(f => f.style.transformOrigin = `50% 50% ${-w / 2}px`);
+  busy = true; stopTick();
+  go(); stopTick();
+  old.classList.add(`out-${dir}`); face.classList.add(`in-${dir}`);
+  const end = () => { old.remove(); face.classList.remove(`in-${dir}`); face.style.transformOrigin = ''; busy = false; restart(); };
+  face.addEventListener('animationend', end, { once: true });
+}
+
+function stopTick() { cancelAnimationFrame(raf); raf = 0; }
+function restart() { stopTick(); if (!open || busy) return; if (!paused) { t0 = performance.now() - elapsed; raf = requestAnimationFrame(tick); } else if (curFill) curFill.style.transform = `scaleX(${elapsed / dur})`; }
+function tick(now) {
+  elapsed = now - t0;
+  const f = Math.min(1, elapsed / dur);
+  if (curFill) curFill.style.transform = `scaleX(${f})`;
+  if (f >= 1) { raf = 0; next(); return; }
+  raf = requestAnimationFrame(tick);
+}
+function setPaused(p) {
+  paused = p;
+  if (p) { stopTick(); }
+  else { restart(); }
+}
+function setUserPaused(p) {
+  userPaused = p;
+  $('#pauseUse').setAttribute('href', p ? '#i-play' : '#i-pause');
+  story.querySelector('[data-v=pause]').setAttribute('aria-label', p ? 'המשך' : 'השהיה');
+  setPaused(p);
+}
+
+function next() {
+  if (busy) return;
+  const c = CH[ci];
+  if (si < c.answers.length - 1) show(ci, si + 1);
+  else if (ci < CH.length - 1) show(ci + 1, startIndex(CH[ci + 1]), 'next');
+  else { close(); toast('סיימתם את כל התירוצים'); }
+}
+function prev() {
+  if (busy) return;
+  if (si > 0) show(ci, si - 1);
+  else if (ci > 0) show(ci - 1, 0, 'prev');
+  else { elapsed = 0; restart(); }
+}
+function nextChapter() { if (busy) return; if (ci < CH.length - 1) show(ci + 1, startIndex(CH[ci + 1]), 'next'); else close(); }
+function prevChapter() { if (busy) return; if (ci > 0) show(ci - 1, startIndex(CH[ci - 1]), 'prev'); else { elapsed = 0; restart(); } }
+function startIndex(c) { if (c.intro) return 0; const p = progress[c.id] ?? -1; return p + 1 < c.answers.length ? p + 1 : 0; }
+
+function openViewer(nci, nsi, fromHash) {
+  opener = document.activeElement;
+  V.hidden = false; document.body.style.overflow = 'hidden';
+  if (!open) {
+    open = true;
+    if (!fromHash) pushed = hist('pushState', { v: 1 }, '#');
+  }
+  setUserPaused(false);
+  show(nci, nsi ?? startIndex(CH[nci]));
+  V.focus({ preventScroll: true });
+  if (!store.get('ys-hint', false)) { $('#hint').hidden = false; setPaused(true); }
+}
+function close(fromPop) {
+  if (!open) return;
+  open = false; stopTick();
+  V.hidden = true; document.body.style.overflow = '';
+  renderTray(); renderGrid();
+  if (!fromPop) { if (pushed) { try { history.back(); } catch {} } else hist('replaceState', null, location.pathname + location.search); }
+  pushed = false;
+  if (opener && opener.focus) opener.focus({ preventScroll: true });
+}
+window.addEventListener('popstate', () => { if (open) close(true); });
+
+function dismissHint() { $('#hint').hidden = true; store.set('ys-hint', true); setPaused(userPaused); }
+
+/* gestures */
+let p0 = null, holdT = 0, holding = false, moved = false;
+story.addEventListener('pointerdown', e => {
+  if (e.button > 0 || e.target.closest('button,a')) return;
+  if (!$('#hint').hidden) { dismissHint(); p0 = null; return; }
+  p0 = { x: e.clientX, y: e.clientY }; moved = false; holding = false;
+  story.setPointerCapture(e.pointerId);
+  holdT = setTimeout(() => { holding = true; setPaused(true); story.classList.add('holding'); }, 220);
+});
+story.addEventListener('pointermove', e => {
+  if (!p0) return;
+  const dx = e.clientX - p0.x, dy = e.clientY - p0.y;
+  if (!moved && Math.hypot(dx, dy) > 10) { moved = true; clearTimeout(holdT); if (!holding) setPaused(true); }
+  if (moved && dy > 0 && Math.abs(dy) > Math.abs(dx)) { story.classList.remove('back'); story.style.transform = `translateY(${dy}px) scale(${1 - Math.min(dy, 400) / 2000})`; }
+});
+function endPointer(e) {
+  if (!p0) return;
+  clearTimeout(holdT);
+  const dx = e.clientX - p0.x, dy = e.clientY - p0.y;
+  p0 = null;
+  story.classList.remove('holding');
+  const resetPos = () => { story.classList.add('back'); story.style.transform = ''; };
+  if (moved) {
+    if (dy > 90 && Math.abs(dy) > Math.abs(dx)) { story.style.transform = ''; close(); return; }
+    resetPos();
+    if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy)) { setPaused(userPaused); dx > 0 ? nextChapter() : prevChapter(); return; }
+    setPaused(userPaused); return;
+  }
+  if (holding) { holding = false; setPaused(userPaused); return; }
+  const r = story.getBoundingClientRect();
+  const xr = (e.clientX - r.left) / r.width;
+  xr > 0.7 ? prev() : next();
+}
+story.addEventListener('pointerup', endPointer);
+story.addEventListener('pointercancel', e => { if (p0) { p0 = null; clearTimeout(holdT); story.classList.remove('holding'); story.style.transform = ''; setPaused(userPaused); } });
+story.addEventListener('contextmenu', e => e.preventDefault());
+
+V.addEventListener('click', e => {
+  const b = e.target.closest('[data-v]'); if (!b) return;
+  const v = b.dataset.v;
+  if (v === 'close') close();
+  else if (v === 'next') next();
+  else if (v === 'prev') prev();
+  else if (v === 'pause') setUserPaused(!userPaused);
+  else if (v === 'like') {
+    const c = CH[ci], id = aid(c, si);
+    likes.has(id) ? likes.delete(id) : likes.add(id);
+    store.set('ys-likes', [...likes]);
+    const on = likes.has(id);
+    story.classList.toggle('liked', on); b.setAttribute('aria-pressed', on);
+    const s = b.firstElementChild; s.classList.remove('pop'); void s.offsetWidth; s.classList.add('pop');
+    if (on) toast('נשמר בלשונית ״אהבתי״');
+  } else if (v === 'share') {
+    const c = CH[ci], a = c.answers[si];
+    const url = location.origin + location.pathname + (c.intro ? '#s/q' : `#s/${c.id}/${si + 1}`);
+    share(a.t, `${a.t}\n${a.s}\n(${a.src})`, url);
+  }
+});
+V.addEventListener('keydown', e => {
+  if (!open) return;
+  if (!$('#hint').hidden && e.key !== 'Tab') { dismissHint(); if (e.key !== 'Escape') return; }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); next(); }
+  else if (e.key === 'ArrowRight') { e.preventDefault(); prev(); }
+  else if (e.key === 'ArrowUp' || e.key === 'PageDown') { e.preventDefault(); nextChapter(); }
+  else if (e.key === 'PageUp') { e.preventDefault(); prevChapter(); }
+  else if (e.key === 'Escape' || e.key === 'ArrowDown') { e.preventDefault(); close(); }
+  else if (e.key === ' ' && !e.target.closest('button,a')) { e.preventDefault(); setUserPaused(!userPaused); }
+  else if (e.key === 'Tab') { // keep focus inside
+    const f = [...V.querySelectorAll('button:not([hidden]),a[href]')].filter(n => n.offsetParent);
+    if (!f.length) return;
+    if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f.at(-1).focus(); }
+    else if (!e.shiftKey && document.activeElement === f.at(-1)) { e.preventDefault(); f[0].focus(); }
+  }
+});
+document.addEventListener('visibilitychange', () => { if (!open) return; document.hidden ? setPaused(true) : setPaused(userPaused || !$('#hint').hidden); });
+
+/* global buttons */
+document.addEventListener('click', e => {
+  const o = e.target.closest('[data-open]');
+  if (o && !V.contains(o)) { openViewer(+o.dataset.open, o.dataset.i != null ? +o.dataset.i : undefined); return; }
+  const a = e.target.closest('[data-act]'); if (!a) return;
+  const act = a.dataset.act;
+  if (act === 'random') { const x = flat[Math.floor(Math.random() * flat.length)]; openViewer(x.ci, x.i); }
+  else if (act === 'search') { $('#book').scrollIntoView({ behavior: 'smooth' }); setTimeout(() => $('#q').focus({ preventScroll: true }), 350); }
+  else if (act === 'home') scrollTo({ top: 0, behavior: 'smooth' });
+  else if (act === 'share-site') share(document.title, 'למה חנוכה שמונה ימים? מאות תירוצים על קושיית הבית יוסף, כמו סטוריז', location.origin + location.pathname);
+});
+
+/* deep link */
+function fromHash() {
+  const m = location.hash.match(/^#s\/([a-z]+)(?:\/(\d+))?/);
+  if (!m) return;
+  const i = CH.findIndex(c => c.id === m[1]);
+  if (i < 0) return;
+  const n = Math.min(Math.max((+m[2] || 1) - 1, 0), CH[i].answers.length - 1);
+  openViewer(i, n, true);
+}
+fromHash();
+window.addEventListener('hashchange', () => { if (!open) fromHash(); });
+})();
+</script>
+</body>
+</html>
